@@ -1,0 +1,12 @@
+numpy>=2.3
+pandas>=2.3
+pyarrow>=21.0
+scipy>=1.16
+statsmodels>=0.14
+scikit-learn>=1.7
+lightgbm>=4.7
+ruptures>=1.1
+astropy>=7.1
+matplotlib>=3.10
+seaborn>=0.13
+jupyter

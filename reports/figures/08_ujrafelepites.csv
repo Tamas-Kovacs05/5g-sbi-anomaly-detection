@@ -1,0 +1,20 @@
+﻿kör,munkamenet,tranzakció,fázisbesorolás,"riaszt (op+fázis, c = 1,5)",riasztó munkamenet,riasztana felépítési fázissal
+A: lebontás után létrehozás nélkül nyíló munkamenet (mind),21,139,steady 108/teardown 31,50,10,3
+  A: assign_ebi,8,8,,0,0,0
+  A: create,1,1,,1,1,1
+  A: modify,8,94,,46,8,0
+  A: n1n2,8,15,,1,1,0
+  A: notify,18,18,,1,1,1
+  A: release,3,3,,1,1,1
+B: ebből assign_ebi-vel újrainduló (felépítési jellegű),8,125,steady 97/teardown 28,48,8,1
+  B: assign_ebi,8,8,,0,0,0
+  B: modify,8,94,,46,8,0
+  B: n1n2,8,15,,1,1,0
+  B: notify,8,8,,1,1,1
+C: B első 30 s-a (a felépítési burst),8,32,steady 28/teardown 4,10,8,0
+  C: assign_ebi,8,8,,0,0,0
+  C: modify,8,15,,10,8,0
+  C: n1n2,8,8,,0,0,0
+  C: notify,1,1,,0,0,0
+D: C üzemi fázisba sorolt modify-ai (a fázistévesztés),8,12,steady 12,9,8,0
+  D: modify,8,12,,9,8,0

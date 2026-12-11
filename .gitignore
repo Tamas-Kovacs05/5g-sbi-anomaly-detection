@@ -1,0 +1,18 @@
+# Anonimizálási só: soha ne kerüljön verziókezelésbe
+config/
+
+# Nyers és származtatott adat
+data/
+*.parquet
+*.pkl
+*.json
+!notebooks/*.ipynb
+sbi*.txt
+reports/eredmenyek/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/

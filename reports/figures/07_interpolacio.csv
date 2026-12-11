@@ -1,0 +1,151 @@
+﻿keret,osztály,riasztás/nap,módszer,recall %
+A: teljes adat,rövid életű,10,globális,
+A: teljes adat,rövid életű,10,op,
+A: teljes adat,rövid életű,10,op + fázis,
+A: teljes adat,rövid életű,10,op + fázis + ctype3,
+A: teljes adat,rövid életű,10,relatív,
+A: teljes adat,rövid életű,10,op + fázis VAGY relatív,
+A: teljes adat,rövid életű,10,op + fázis + ctype3 VAGY relatív,
+A: teljes adat,rövid életű,10,op + fázis ÉS relatív,42.45368505368506
+A: teljes adat,rövid életű,10,"ML, osztályonkénti küszöb",53.87896062271062
+A: teljes adat,rövid életű,10,"ML, csoportonkénti küszöb",46.480041697433
+A: teljes adat,rövid életű,20,globális,
+A: teljes adat,rövid életű,20,op,
+A: teljes adat,rövid életű,20,op + fázis,57.846016030174454
+A: teljes adat,rövid életű,20,op + fázis + ctype3,55.17423205933141
+A: teljes adat,rövid életű,20,relatív,71.17333804809053
+A: teljes adat,rövid életű,20,op + fázis VAGY relatív,
+A: teljes adat,rövid életű,20,op + fázis + ctype3 VAGY relatív,
+A: teljes adat,rövid életű,20,op + fázis ÉS relatív,65.77885839650546
+A: teljes adat,rövid életű,20,"ML, osztályonkénti küszöb",67.12288615482532
+A: teljes adat,rövid életű,20,"ML, csoportonkénti küszöb",66.57487966578876
+A: teljes adat,rövid életű,30,globális,
+A: teljes adat,rövid életű,30,op,
+A: teljes adat,rövid életű,30,op + fázis,71.5001143001143
+A: teljes adat,rövid életű,30,op + fázis + ctype3,71.71077628511838
+A: teljes adat,rövid életű,30,relatív,75.39337194337195
+A: teljes adat,rövid életű,30,op + fázis VAGY relatív,77.73214285714286
+A: teljes adat,rövid életű,30,op + fázis + ctype3 VAGY relatív,77.90319883678661
+A: teljes adat,rövid életű,30,op + fázis ÉS relatív,72.22945311360985
+A: teljes adat,rövid életű,30,"ML, osztályonkénti küszöb",73.42116117933608
+A: teljes adat,rövid életű,30,"ML, csoportonkénti küszöb",76.26709022440485
+A: teljes adat,hosszú életű,30,globális,
+A: teljes adat,hosszú életű,30,op,51.690194981531036
+A: teljes adat,hosszú életű,30,op + fázis,53.82025611380973
+A: teljes adat,hosszú életű,30,op + fázis + ctype3,69.62030820702434
+A: teljes adat,hosszú életű,30,relatív,42.21640234069145
+A: teljes adat,hosszú életű,30,op + fázis VAGY relatív,47.509603812744494
+A: teljes adat,hosszú életű,30,op + fázis + ctype3 VAGY relatív,63.794116992164476
+A: teljes adat,hosszú életű,30,op + fázis ÉS relatív,55.368010058623085
+A: teljes adat,hosszú életű,30,"ML, osztályonkénti küszöb",50.14736271963783
+A: teljes adat,hosszú életű,30,"ML, csoportonkénti küszöb",70.70309998927327
+A: teljes adat,hosszú életű,50,globális,
+A: teljes adat,hosszú életű,50,op,68.85594777502315
+A: teljes adat,hosszú életű,50,op + fázis,68.2754755013581
+A: teljes adat,hosszú életű,50,op + fázis + ctype3,87.26238362379839
+A: teljes adat,hosszú életű,50,relatív,64.36945965835538
+A: teljes adat,hosszú életű,50,op + fázis VAGY relatív,66.46910230023761
+A: teljes adat,hosszú életű,50,op + fázis + ctype3 VAGY relatív,81.8603749206373
+A: teljes adat,hosszú életű,50,op + fázis ÉS relatív,66.28191993541516
+A: teljes adat,hosszú életű,50,"ML, osztályonkénti küszöb",71.58104590567183
+A: teljes adat,hosszú életű,50,"ML, csoportonkénti küszöb",81.94664791664317
+"B: teszt, teljes adatos küszöb",rövid életű,10,globális,
+"B: teszt, teljes adatos küszöb",rövid életű,10,op,
+"B: teszt, teljes adatos küszöb",rövid életű,10,op + fázis,63.10356542682124
+"B: teszt, teljes adatos küszöb",rövid életű,10,op + fázis + ctype3,64.95444555444556
+"B: teszt, teljes adatos küszöb",rövid életű,10,relatív,69.62350106034316
+"B: teszt, teljes adatos küszöb",rövid életű,10,op + fázis VAGY relatív,69.8918081918082
+"B: teszt, teljes adatos küszöb",rövid életű,10,op + fázis + ctype3 VAGY relatív,68.53560772560772
+"B: teszt, teljes adatos küszöb",rövid életű,10,op + fázis ÉS relatív,63.913794682329176
+"B: teszt, teljes adatos küszöb",rövid életű,10,"ML, osztályonkénti küszöb",62.841303308220596
+"B: teszt, teljes adatos küszöb",rövid életű,10,"ML, csoportonkénti küszöb",66.98771228771228
+"B: teszt, teljes adatos küszöb",rövid életű,20,globális,
+"B: teszt, teljes adatos küszöb",rövid életű,20,op,
+"B: teszt, teljes adatos küszöb",rövid életű,20,op + fázis,70.55611547543367
+"B: teszt, teljes adatos küszöb",rövid életű,20,op + fázis + ctype3,71.52300225547647
+"B: teszt, teljes adatos küszöb",rövid életű,20,relatív,79.75590174531351
+"B: teszt, teljes adatos küszöb",rövid életű,20,op + fázis VAGY relatív,78.01344386607545
+"B: teszt, teljes adatos küszöb",rövid életű,20,op + fázis + ctype3 VAGY relatív,77.52908424908425
+"B: teszt, teljes adatos küszöb",rövid életű,20,op + fázis ÉS relatív,69.50949782975646
+"B: teszt, teljes adatos küszöb",rövid életű,20,"ML, osztályonkénti küszöb",75.04858474858474
+"B: teszt, teljes adatos küszöb",rövid életű,20,"ML, csoportonkénti küszöb",
+"B: teszt, teljes adatos küszöb",rövid életű,30,globális,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op + fázis,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op + fázis + ctype3,
+"B: teszt, teljes adatos küszöb",rövid életű,30,relatív,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op + fázis VAGY relatív,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op + fázis + ctype3 VAGY relatív,
+"B: teszt, teljes adatos küszöb",rövid életű,30,op + fázis ÉS relatív,
+"B: teszt, teljes adatos küszöb",rövid életű,30,"ML, osztályonkénti küszöb",
+"B: teszt, teljes adatos küszöb",rövid életű,30,"ML, csoportonkénti küszöb",
+"B: teszt, teljes adatos küszöb",hosszú életű,30,globális,
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op,46.167578476736395
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op + fázis,44.63238614401362
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op + fázis + ctype3,55.38536976761238
+"B: teszt, teljes adatos küszöb",hosszú életű,30,relatív,47.59452109492205
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op + fázis VAGY relatív,47.23911763677922
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op + fázis + ctype3 VAGY relatív,
+"B: teszt, teljes adatos küszöb",hosszú életű,30,op + fázis ÉS relatív,47.432785687121985
+"B: teszt, teljes adatos küszöb",hosszú életű,30,"ML, osztályonkénti küszöb",45.37083426979315
+"B: teszt, teljes adatos küszöb",hosszú életű,30,"ML, csoportonkénti küszöb",62.0240417672321
+"B: teszt, teljes adatos küszöb",hosszú életű,50,globális,
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op,64.22980383415484
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op + fázis,65.21215984396895
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op + fázis + ctype3,81.70892654416295
+"B: teszt, teljes adatos küszöb",hosszú életű,50,relatív,62.225493339706226
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op + fázis VAGY relatív,66.1111988074979
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op + fázis + ctype3 VAGY relatív,80.52585111584553
+"B: teszt, teljes adatos küszöb",hosszú életű,50,op + fázis ÉS relatív,59.8729579455211
+"B: teszt, teljes adatos küszöb",hosszú életű,50,"ML, osztályonkénti küszöb",62.47202949723828
+"B: teszt, teljes adatos küszöb",hosszú életű,50,"ML, csoportonkénti küszöb",77.65515644985211
+"C: teszt, tanító küszöb",rövid életű,10,globális,
+"C: teszt, tanító küszöb",rövid életű,10,op,
+"C: teszt, tanító küszöb",rövid életű,10,op + fázis,88.16507936507936
+"C: teszt, tanító küszöb",rövid életű,10,op + fázis + ctype3,81.65570818070817
+"C: teszt, tanító küszöb",rövid életű,10,relatív,79.70865384615384
+"C: teszt, tanító küszöb",rövid életű,10,op + fázis VAGY relatív,75.4310147299509
+"C: teszt, tanító küszöb",rövid életű,10,op + fázis + ctype3 VAGY relatív,76.76554510781315
+"C: teszt, tanító küszöb",rövid életű,10,op + fázis ÉS relatív,81.08524377920929
+"C: teszt, tanító küszöb",rövid életű,10,"ML, osztályonkénti küszöb",70.78026806526806
+"C: teszt, tanító küszöb",rövid életű,10,"ML, csoportonkénti küszöb",77.8718414918415
+"C: teszt, tanító küszöb",rövid életű,20,globális,
+"C: teszt, tanító küszöb",rövid életű,20,op,
+"C: teszt, tanító küszöb",rövid életű,20,op + fázis,91.1559686888454
+"C: teszt, tanító küszöb",rövid életű,20,op + fázis + ctype3,92.10476190476192
+"C: teszt, tanító küszöb",rövid életű,20,relatív,84.93547008547009
+"C: teszt, tanító küszöb",rövid életű,20,op + fázis VAGY relatív,91.46959706959707
+"C: teszt, tanító küszöb",rövid életű,20,op + fázis + ctype3 VAGY relatív,90.9952380952381
+"C: teszt, tanító küszöb",rövid életű,20,op + fázis ÉS relatív,86.1663772051703
+"C: teszt, tanító küszöb",rövid életű,20,"ML, osztályonkénti küszöb",78.534700405977
+"C: teszt, tanító küszöb",rövid életű,20,"ML, csoportonkénti küszöb",
+"C: teszt, tanító küszöb",rövid életű,30,globális,
+"C: teszt, tanító küszöb",rövid életű,30,op,50.31412138586051
+"C: teszt, tanító küszöb",rövid életű,30,op + fázis,
+"C: teszt, tanító küszöb",rövid életű,30,op + fázis + ctype3,93.16296296296296
+"C: teszt, tanító küszöb",rövid életű,30,relatív,90.00995115995116
+"C: teszt, tanító küszöb",rövid életű,30,op + fázis VAGY relatív,93.07332667332668
+"C: teszt, tanító küszöb",rövid életű,30,op + fázis + ctype3 VAGY relatív,92.85881126173098
+"C: teszt, tanító küszöb",rövid életű,30,op + fázis ÉS relatív,
+"C: teszt, tanító küszöb",rövid életű,30,"ML, osztályonkénti küszöb",
+"C: teszt, tanító küszöb",rövid életű,30,"ML, csoportonkénti küszöb",
+"C: teszt, tanító küszöb",hosszú életű,30,globális,
+"C: teszt, tanító küszöb",hosszú életű,30,op,44.76469488724299
+"C: teszt, tanító küszöb",hosszú életű,30,op + fázis,44.805070037645905
+"C: teszt, tanító küszöb",hosszú életű,30,op + fázis + ctype3,55.38237698407613
+"C: teszt, tanító küszöb",hosszú életű,30,relatív,48.013022482591516
+"C: teszt, tanító küszöb",hosszú életű,30,op + fázis VAGY relatív,47.49077369440591
+"C: teszt, tanító küszöb",hosszú életű,30,op + fázis + ctype3 VAGY relatív,
+"C: teszt, tanító küszöb",hosszú életű,30,op + fázis ÉS relatív,49.45735195443199
+"C: teszt, tanító küszöb",hosszú életű,30,"ML, osztályonkénti küszöb",42.49892862667423
+"C: teszt, tanító küszöb",hosszú életű,30,"ML, csoportonkénti küszöb",64.58053520157289
+"C: teszt, tanító küszöb",hosszú életű,50,globális,
+"C: teszt, tanító küszöb",hosszú életű,50,op,64.12587333939008
+"C: teszt, tanító küszöb",hosszú életű,50,op + fázis,64.9929757574381
+"C: teszt, tanító küszöb",hosszú életű,50,op + fázis + ctype3,81.7625662095635
+"C: teszt, tanító küszöb",hosszú életű,50,relatív,60.38276734565429
+"C: teszt, tanító küszöb",hosszú életű,50,op + fázis VAGY relatív,65.41451662890942
+"C: teszt, tanító küszöb",hosszú életű,50,op + fázis + ctype3 VAGY relatív,81.23742207837353
+"C: teszt, tanító küszöb",hosszú életű,50,op + fázis ÉS relatív,59.702523396578485
+"C: teszt, tanító küszöb",hosszú életű,50,"ML, osztályonkénti küszöb",61.860229875717195
+"C: teszt, tanító küszöb",hosszú életű,50,"ML, csoportonkénti küszöb",78.85257784732778

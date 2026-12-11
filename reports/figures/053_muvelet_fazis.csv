@@ -1,0 +1,12 @@
+﻿op,tranzakció,medián,fázis
+assign_ebi,1166,42.164,felépítés
+create,1234,182.6435,felépítés
+modify,2095,84.003,felépítés
+modify,79865,7.376,üzem
+modify,1449,1.454,lebontás
+n1n2,1175,48.633,felépítés
+n1n2,3365,21.318,üzem
+n1n2,996,45.494,lebontás
+notify,1021,51.63,lebontás
+release,68,9.509,lebontás
+retrieve,73,66.619,üzem

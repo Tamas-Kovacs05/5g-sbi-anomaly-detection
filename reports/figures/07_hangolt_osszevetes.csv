@@ -1,0 +1,9 @@
+﻿módszer,osztály,modell,"recall % (c = 1,5)","riasztás/nap (c = 1,5)",recall % @ 10/nap,recall % @ 20/nap,recall % @ 30/nap,recall % @ 50/nap
+"ML, osztályonkénti küszöb",rövid életű,rögzített,52.60777555777556,4.375,70.78026806526806,78.534700405977,,
+"ML, osztályonkénti küszöb",rövid életű,hangolt,41.992873792873795,2.0,60.03503163503163,64.01183954933954,67.98864746364747,
+"ML, osztályonkénti küszöb",hosszú életű,rögzített,71.63679640135163,63.0,,,42.49892862667423,61.860229875717195
+"ML, osztályonkénti küszöb",hosszú életű,hangolt,71.0696082183776,69.375,,,42.453217497208776,57.575324028280626
+"ML, csoportonkénti küszöb",rövid életű,rögzített,56.48679653679653,4.875,77.8718414918415,,,
+"ML, csoportonkénti küszöb",rövid életű,hangolt,57.13266733266733,10.375,56.427226477226476,,,
+"ML, csoportonkénti küszöb",hosszú életű,rögzített,78.05646064076224,48.375,,,64.58053520157289,78.85257784732778
+"ML, csoportonkénti küszöb",hosszú életű,hangolt,78.29309658357634,50.0,,,64.72669519722196,78.29309658357634

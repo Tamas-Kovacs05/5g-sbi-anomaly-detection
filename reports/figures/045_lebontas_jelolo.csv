@@ -1,0 +1,5 @@
+﻿NAS-üzenettípus,művelet,munkamenet,%
+PDU session release command,n1n2,996,88.69100623330365
+PDU session release request,modify,75,6.678539626001781
+(nincs NAS),release,46,4.096170970614425
+PDU session release complete,modify,6,0.5342831700801425

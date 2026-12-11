@@ -1,0 +1,541 @@
+﻿keret,szint,modszer,osztaly,mm,mm_ci,tobblet_mm,riasztas_nap
+A: teljes adat,0.5,globalis,rovid_eletu,0.6099365634365634,0.01077873319305679,0.2614768564768565,262.4
+A: teljes adat,0.5,globalis,koztes,,,,58.08
+A: teljes adat,0.5,globalis,hosszu_eletu,0.7790432478866387,0.008520409930204193,0.7439489828498449,214.32
+A: teljes adat,0.5,op,rovid_eletu,0.5942742257742257,0.015035478192484983,0.5028621378621378,101.32
+A: teljes adat,0.5,op,koztes,,,,53.0
+A: teljes adat,0.5,op,hosszu_eletu,0.8318880754728456,0.007422300031870965,0.7860773581463236,243.32
+A: teljes adat,0.5,op+fazis,rovid_eletu,0.8061666666666667,0.013315951038013907,0.6911183816183816,55.92
+A: teljes adat,0.5,op+fazis,koztes,,,,52.0
+A: teljes adat,0.5,op+fazis,hosszu_eletu,0.8548136365018548,0.00808897678673316,0.8006502767134951,303.08
+A: teljes adat,0.5,op+fazis+ctype,rovid_eletu,0.8314999999999999,0.011320779321426791,0.7346898101898102,62.76
+A: teljes adat,0.5,op+fazis+ctype,koztes,,,,55.76
+A: teljes adat,0.5,op+fazis+ctype,hosszu_eletu,0.9477810466459893,0.006261806604076045,0.9000293057836162,216.0
+A: teljes adat,0.5,relativ,rovid_eletu,0.8709523809523809,0.014982681620391318,0.7097972027972028,55.92
+A: teljes adat,0.5,relativ,koztes,,,,52.0
+A: teljes adat,0.5,relativ,hosszu_eletu,0.9528481724746092,0.008662366751099092,0.8981378094021772,303.08
+A: teljes adat,0.5,op+fazis VAGY rel,rovid_eletu,0.899,0.012260368711244885,0.7579400599400599,65.0
+A: teljes adat,0.5,op+fazis VAGY rel,koztes,,,,69.96
+A: teljes adat,0.5,op+fazis VAGY rel,hosszu_eletu,0.9608327251718057,0.007293188438196501,0.8917850301039957,374.64
+A: teljes adat,0.5,op+fazis+ctype VAGY rel,rovid_eletu,0.9103333333333333,0.012628640613410862,0.7834638694638695,68.24
+A: teljes adat,0.5,op+fazis+ctype VAGY rel,koztes,,,,75.32
+A: teljes adat,0.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.960915663200146,0.007334446579305037,0.8900466763972512,364.16
+A: teljes adat,0.5,op+fazis ES rel,rovid_eletu,0.7707857142857143,0.013878842410902537,0.6328326673326673,46.84
+A: teljes adat,0.5,op+fazis ES rel,koztes,,,,34.04
+A: teljes adat,0.5,op+fazis ES rel,hosszu_eletu,0.8468290838046585,0.00919629157596891,0.808193532202153,231.52
+A: teljes adat,0.5,ML,rovid_eletu,0.8221355311355312,0.01676247660206168,0.7161849816849817,43.96
+A: teljes adat,0.5,ML,koztes,,,,8.28
+A: teljes adat,0.5,ML,hosszu_eletu,0.9478203870948125,0.006886685505453041,0.8966503223256097,304.08
+A: teljes adat,0.5,ML csoport,rovid_eletu,0.8571831501831502,0.011420853950802886,0.7765261405261406,40.88
+A: teljes adat,0.5,ML csoport,koztes,,,,25.84
+A: teljes adat,0.5,ML csoport,hosszu_eletu,0.9248276622270876,0.011243718547906916,0.8958762467311319,159.72
+A: teljes adat,1.0,globalis,rovid_eletu,0.6026838161838162,0.009283608018351755,0.26594572094572094,248.96
+A: teljes adat,1.0,globalis,koztes,,,,44.48
+A: teljes adat,1.0,globalis,hosszu_eletu,0.716412987289424,0.018672021341759527,0.6976401052119443,139.04
+A: teljes adat,1.0,op,rovid_eletu,0.5683339993339993,0.014809696354784551,0.47021495171495176,87.44
+A: teljes adat,1.0,op,koztes,,,,46.8
+A: teljes adat,1.0,op,hosszu_eletu,0.7612271179225202,0.009671604947653189,0.7380185337225568,119.08
+A: teljes adat,1.0,op+fazis,rovid_eletu,0.7513649683649684,0.019135619013974734,0.6478954378954379,35.88
+A: teljes adat,1.0,op+fazis,koztes,,,,46.2
+A: teljes adat,1.0,op+fazis,hosszu_eletu,0.7712333515781792,0.00803819415716119,0.7468342911877395,130.56
+A: teljes adat,1.0,op+fazis+ctype,rovid_eletu,0.7737459207459207,0.017780804934376945,0.6777525807525808,40.92
+A: teljes adat,1.0,op+fazis+ctype,koztes,,,,48.28
+A: teljes adat,1.0,op+fazis+ctype,hosszu_eletu,0.917409269902086,0.012393589973463707,0.8937339977498023,110.56
+A: teljes adat,1.0,relativ,rovid_eletu,0.7931904761904762,0.016920071889579495,0.6769681984681984,35.88
+A: teljes adat,1.0,relativ,koztes,,,,46.2
+A: teljes adat,1.0,relativ,hosszu_eletu,0.8731711822660099,0.012165604550366462,0.8387529647874474,130.56
+A: teljes adat,1.0,op+fazis VAGY rel,rovid_eletu,0.833952380952381,0.014255256627660823,0.7015872460872461,48.4
+A: teljes adat,1.0,op+fazis VAGY rel,koztes,,,,64.0
+A: teljes adat,1.0,op+fazis VAGY rel,hosszu_eletu,0.901457117010278,0.007825237960757537,0.8680798059964726,159.16
+A: teljes adat,1.0,op+fazis+ctype VAGY rel,rovid_eletu,0.8386190476190476,0.01431187818946002,0.7210634365634365,50.12
+A: teljes adat,1.0,op+fazis+ctype VAGY rel,koztes,,,,65.72
+A: teljes adat,1.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.9249292632123092,0.010316978377286715,0.8913923858176732,162.24
+A: teljes adat,1.0,op+fazis ES rel,rovid_eletu,0.7031744921744922,0.01942974771417256,0.6124668664668664,23.36
+A: teljes adat,1.0,op+fazis ES rel,koztes,,,,28.4
+A: teljes adat,1.0,op+fazis ES rel,hosszu_eletu,0.7408640835005778,0.010652846505099732,0.7133407833120476,101.96
+A: teljes adat,1.0,ML,rovid_eletu,0.6233619713619714,0.02711614300990988,0.5594187479187479,12.4
+A: teljes adat,1.0,ML,koztes,,,,1.32
+A: teljes adat,1.0,ML,hosszu_eletu,0.8844246411846987,0.013413265313287593,0.8659897448762391,128.92
+A: teljes adat,1.0,ML csoport,rovid_eletu,0.6837948717948719,0.0141895940747517,0.6156373626373626,20.92
+A: teljes adat,1.0,ML csoport,koztes,,,,16.96
+A: teljes adat,1.0,ML csoport,hosszu_eletu,0.8709538253360092,0.0150646785065253,0.8572096028705225,59.32
+A: teljes adat,1.5,globalis,rovid_eletu,0.6003504828504829,0.010418343987606549,0.2682314352314352,230.84
+A: teljes adat,1.5,globalis,koztes,,,,31.96
+A: teljes adat,1.5,globalis,hosszu_eletu,0.6295650884875024,0.019863662507876502,0.5936997126436782,102.72
+A: teljes adat,1.5,op,rovid_eletu,0.5553504828504828,0.01339512596899671,0.4633742923742924,66.08
+A: teljes adat,1.5,op,koztes,,,,34.16
+A: teljes adat,1.5,op,hosszu_eletu,0.7106894651219363,0.018927686582181073,0.7000614243142979,54.68
+A: teljes adat,1.5,op+fazis,rovid_eletu,0.6872953712953713,0.019956619402348847,0.5910401265401266,25.52
+A: teljes adat,1.5,op+fazis,koztes,,,,34.92
+A: teljes adat,1.5,op+fazis,hosszu_eletu,0.7232554126375965,0.017709256089196934,0.712093101927872,65.2
+A: teljes adat,1.5,op+fazis+ctype,rovid_eletu,0.7106763236763236,0.017985943513183805,0.6198972693972694,28.76
+A: teljes adat,1.5,op+fazis+ctype,koztes,,,,42.44
+A: teljes adat,1.5,op+fazis+ctype,hosszu_eletu,0.8928989159520769,0.015429375265738307,0.87915469348659,58.56
+A: teljes adat,1.5,relativ,rovid_eletu,0.7240238095238095,0.017055740128913463,0.6126348651348652,25.52
+A: teljes adat,1.5,relativ,koztes,,,,34.92
+A: teljes adat,1.5,relativ,hosszu_eletu,0.7373120400778447,0.016555363267933516,0.6981533555312291,65.2
+A: teljes adat,1.5,op+fazis VAGY rel,rovid_eletu,0.7904047619047618,0.013646482227775128,0.6735872460872461,37.2
+A: teljes adat,1.5,op+fazis VAGY rel,koztes,,,,48.2
+A: teljes adat,1.5,op+fazis VAGY rel,hosszu_eletu,0.7972783251231527,0.014876223348682735,0.7812155628534938,89.4
+A: teljes adat,1.5,op+fazis+ctype VAGY rel,rovid_eletu,0.7937380952380952,0.012616322760614529,0.6796824841824842,37.44
+A: teljes adat,1.5,op+fazis+ctype VAGY rel,koztes,,,,53.68
+A: teljes adat,1.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.8970369230067506,0.014448097825830212,0.8786898680289484,87.96
+A: teljes adat,1.5,op+fazis ES rel,rovid_eletu,0.5745810855810856,0.02467085333811466,0.48789726939726935,13.84
+A: teljes adat,1.5,op+fazis ES rel,koztes,,,,21.64
+A: teljes adat,1.5,op+fazis ES rel,hosszu_eletu,0.6493010323541932,0.018834272007018992,0.6174733549230675,41.0
+A: teljes adat,1.5,ML,rovid_eletu,0.3978356643356643,0.021945860397392377,0.35024958374958376,6.0
+A: teljes adat,1.5,ML,koztes,,,,0.36
+A: teljes adat,1.5,ML,hosszu_eletu,0.7657337088730767,0.015158187930355628,0.7481917457276653,55.8
+A: teljes adat,1.5,ML csoport,rovid_eletu,0.4852880452880453,0.023941340089476838,0.438535298035298,10.8
+A: teljes adat,1.5,ML csoport,koztes,,,,10.92
+A: teljes adat,1.5,ML csoport,hosszu_eletu,0.7743874293012224,0.020014940565459664,0.76104113452533,41.84
+A: teljes adat,2.0,globalis,rovid_eletu,0.5972076257076258,0.009691178134743432,0.2784695304695305,219.84
+A: teljes adat,2.0,globalis,koztes,,,,23.28
+A: teljes adat,2.0,globalis,hosszu_eletu,0.5542838517910357,0.021298670115116502,0.510065301344037,82.8
+A: teljes adat,2.0,op,rovid_eletu,0.5490171495171495,0.013136026113348246,0.42751714951714953,62.52
+A: teljes adat,2.0,op,koztes,,,,25.32
+A: teljes adat,2.0,op,hosszu_eletu,0.6238718223560177,0.020606427107191207,0.6052683512740984,36.32
+A: teljes adat,2.0,op+fazis,rovid_eletu,0.6405767565767566,0.02327300681599175,0.5428215118215118,22.4
+A: teljes adat,2.0,op+fazis,koztes,,,,26.36
+A: teljes adat,2.0,op+fazis,hosszu_eletu,0.6576017150155081,0.023012509995837982,0.6422918947272396,40.56
+A: teljes adat,2.0,op+fazis+ctype,rovid_eletu,0.6702434232434232,0.023320155224912934,0.5779167499167499,25.56
+A: teljes adat,2.0,op+fazis+ctype,koztes,,,,39.4
+A: teljes adat,2.0,op+fazis+ctype,hosszu_eletu,0.8653285972754363,0.015027491075403373,0.8537878580550995,46.92
+A: teljes adat,2.0,relativ,rovid_eletu,0.7193571428571428,0.01707304287414684,0.6162539127539127,22.4
+A: teljes adat,2.0,relativ,koztes,,,,26.36
+A: teljes adat,2.0,relativ,hosszu_eletu,0.5855532369397312,0.02436065672241006,0.5293615824362952,40.56
+A: teljes adat,2.0,op+fazis VAGY rel,rovid_eletu,0.7837380952380952,0.013482042550927859,0.6791586746586746,32.56
+A: teljes adat,2.0,op+fazis VAGY rel,koztes,,,,37.68
+A: teljes adat,2.0,op+fazis VAGY rel,hosszu_eletu,0.7032580733442803,0.018055496821659606,0.6836823800401387,54.64
+A: teljes adat,2.0,op+fazis+ctype VAGY rel,rovid_eletu,0.7870714285714285,0.014015428340901592,0.6853015318015319,32.84
+A: teljes adat,2.0,op+fazis+ctype VAGY rel,koztes,,,,46.64
+A: teljes adat,2.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.8677783099191145,0.014804764631009704,0.8519220945083014,60.44
+A: teljes adat,2.0,op+fazis ES rel,rovid_eletu,0.5163862803862804,0.02432545042293415,0.43291674991674994,12.24
+A: teljes adat,2.0,op+fazis ES rel,koztes,,,,15.04
+A: teljes adat,2.0,op+fazis ES rel,hosszu_eletu,0.5230814024204828,0.025127874982421458,0.4671873669646658,26.48
+A: teljes adat,2.0,ML,rovid_eletu,0.2023080253080253,0.015420985161366136,0.19065784215784215,2.0
+A: teljes adat,2.0,ML,koztes,,,,0.12
+A: teljes adat,2.0,ML,hosszu_eletu,0.5946174663990755,0.021696295009471702,0.5631083515781792,35.92
+A: teljes adat,2.0,ML csoport,rovid_eletu,0.3439234099234099,0.02392956520158193,0.32605894105894107,5.28
+A: teljes adat,2.0,ML csoport,koztes,,,,8.16
+A: teljes adat,2.0,ML csoport,hosszu_eletu,0.7139534300310163,0.018125765788976397,0.6914533540108253,30.64
+A: teljes adat,3.0,globalis,rovid_eletu,0.5880647685647686,0.010704465192123388,0.23463619713619713,209.6
+A: teljes adat,3.0,globalis,koztes,,,,16.44
+A: teljes adat,3.0,globalis,hosszu_eletu,0.3967223514565469,0.02529552318578228,0.30172117314358693,75.96
+A: teljes adat,3.0,op,rovid_eletu,0.5111600066600067,0.01573386113052398,0.2938981018981019,58.96
+A: teljes adat,3.0,op,koztes,,,,14.4
+A: teljes adat,3.0,op,hosszu_eletu,0.42821173903788845,0.019547092934315138,0.38905271240041356,24.76
+A: teljes adat,3.0,op+fazis,rovid_eletu,0.5360138195138195,0.018977542976160035,0.4353538128538128,18.36
+A: teljes adat,3.0,op+fazis,koztes,,,,14.08
+A: teljes adat,3.0,op+fazis,hosszu_eletu,0.4843824879888098,0.02118441925737561,0.45907376999331023,25.24
+A: teljes adat,3.0,op+fazis+ctype,rovid_eletu,0.5787281052281052,0.02133271399766522,0.48111571761571764,20.88
+A: teljes adat,3.0,op+fazis+ctype,koztes,,,,27.28
+A: teljes adat,3.0,op+fazis+ctype,hosszu_eletu,0.7630385270327799,0.020297955326927138,0.7491583804658517,33.44
+A: teljes adat,3.0,relativ,rovid_eletu,0.7065238095238096,0.018670362791965926,0.6114517149517149,18.36
+A: teljes adat,3.0,relativ,koztes,,,,14.08
+A: teljes adat,3.0,relativ,hosszu_eletu,0.3485150976099252,0.022839658502832844,0.26210629143100406,25.24
+A: teljes adat,3.0,op+fazis VAGY rel,rovid_eletu,0.770904761904762,0.013714953123554108,0.6784517149517149,27.44
+A: teljes adat,3.0,op+fazis VAGY rel,koztes,,,,20.8
+A: teljes adat,3.0,op+fazis VAGY rel,hosszu_eletu,0.5137475673538892,0.018016162412553757,0.4839249604695007,31.84
+A: teljes adat,3.0,op+fazis+ctype VAGY rel,rovid_eletu,0.7722380952380952,0.013452223973178617,0.682546953046953,27.6
+A: teljes adat,3.0,op+fazis+ctype VAGY rel,koztes,,,,30.28
+A: teljes adat,3.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.7709364547223743,0.0194177593780953,0.7525920224411604,39.88
+A: teljes adat,3.0,op+fazis ES rel,rovid_eletu,0.39501381951381953,0.019805907494528624,0.3233061938061938,9.28
+A: teljes adat,3.0,op+fazis ES rel,koztes,,,,7.36
+A: teljes adat,3.0,op+fazis ES rel,hosszu_eletu,0.3065508118956395,0.019611857021425608,0.22743367238338502,18.64
+A: teljes adat,3.0,ML,rovid_eletu,0.04075957375957376,0.009377894263290821,0.04075957375957376,0.32
+A: teljes adat,3.0,ML,koztes,,,,0.0
+A: teljes adat,3.0,ML,hosszu_eletu,0.3416186599160737,0.02617783211492857,0.28715429818159705,19.84
+A: teljes adat,3.0,ML csoport,rovid_eletu,0.11804528804528805,0.011823026412875312,0.11199766899766898,2.08
+A: teljes adat,3.0,ML csoport,koztes,,,,3.52
+A: teljes adat,3.0,ML csoport,hosszu_eletu,0.5179621267408623,0.02316773563692834,0.4994795657726693,12.52
+A: teljes adat,5.0,globalis,rovid_eletu,0.5584029304029304,0.01247609815932657,0.15121245421245422,200.4
+A: teljes adat,5.0,globalis,koztes,,,,8.88
+A: teljes adat,5.0,globalis,hosszu_eletu,0.2304586298120781,0.022775168827164467,0.06968364197530864,70.04
+A: teljes adat,5.0,op,rovid_eletu,0.4746959706959707,0.011942571867792908,0.18393406593406594,55.56
+A: teljes adat,5.0,op,koztes,,,,4.36
+A: teljes adat,5.0,op,hosszu_eletu,0.18036976220884265,0.015747582430152413,0.09687652040381925,20.04
+A: teljes adat,5.0,op+fazis,rovid_eletu,0.3561265401265401,0.016972330216879675,0.26255694305694305,13.12
+A: teljes adat,5.0,op+fazis,koztes,,,,4.16
+A: teljes adat,5.0,op+fazis,hosszu_eletu,0.20450666697074743,0.01705394813109625,0.1262823846013501,20.08
+A: teljes adat,5.0,op+fazis+ctype,rovid_eletu,0.3935074925074925,0.017576794919726194,0.3006045621045621,14.84
+A: teljes adat,5.0,op+fazis+ctype,koztes,,,,12.0
+A: teljes adat,5.0,op+fazis+ctype,hosszu_eletu,0.5788524752174178,0.023160000546647026,0.540856367451195,23.96
+A: teljes adat,5.0,relativ,rovid_eletu,0.5642862137862138,0.021657260974112743,0.4767214452214453,13.12
+A: teljes adat,5.0,relativ,koztes,,,,4.16
+A: teljes adat,5.0,relativ,hosszu_eletu,0.28937693851486956,0.02837749381531774,0.2016784497962659,20.08
+A: teljes adat,5.0,op+fazis VAGY rel,rovid_eletu,0.6396195471195472,0.020373222902364582,0.5230547785547786,22.16
+A: teljes adat,5.0,op+fazis VAGY rel,koztes,,,,6.44
+A: teljes adat,5.0,op+fazis VAGY rel,hosszu_eletu,0.3347741820227452,0.024263164071636013,0.2570955345739828,23.32
+A: teljes adat,5.0,op+fazis+ctype VAGY rel,rovid_eletu,0.6436195471195472,0.022075781796824918,0.5270547785547786,22.8
+A: teljes adat,5.0,op+fazis+ctype VAGY rel,koztes,,,,13.64
+A: teljes adat,5.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.5964811013805267,0.023685935320129227,0.5552111840904945,26.92
+A: teljes adat,5.0,op+fazis ES rel,rovid_eletu,0.23226939726939727,0.016724249161970184,0.20327122877122877,4.08
+A: teljes adat,5.0,op+fazis ES rel,koztes,,,,1.88
+A: teljes adat,5.0,op+fazis ES rel,hosszu_eletu,0.1558356139390622,0.020126891876168892,0.0686331569664903,16.84
+A: teljes adat,5.0,ML,rovid_eletu,0.0007692307692307692,0.0015076923076923078,0.0007692307692307692,0.0
+A: teljes adat,5.0,ML,koztes,,,,0.0
+A: teljes adat,5.0,ML,hosszu_eletu,0.08913698078209573,0.013463774715675602,0.0858631712582862,1.24
+A: teljes adat,5.0,ML csoport,rovid_eletu,0.010816849816849817,0.004509787344060323,0.008816849816849815,0.52
+A: teljes adat,5.0,ML csoport,koztes,,,,0.12
+A: teljes adat,5.0,ML csoport,hosszu_eletu,0.2510130830748647,0.018045463970554804,0.20462487836769444,5.52
+"B: teszt, teljes adatos küszöb",0.5,globalis,rovid_eletu,0.5660977355977356,0.010554703754455375,0.19936513486513485,138.75
+"B: teszt, teljes adatos küszöb",0.5,globalis,koztes,,,,21.125
+"B: teszt, teljes adatos küszöb",0.5,globalis,hosszu_eletu,0.7632098836621576,0.010293606598141436,0.7111316516904348,309.375
+"B: teszt, teljes adatos küszöb",0.5,op,rovid_eletu,0.543431068931069,0.013087855390559061,0.4746142191142191,48.875
+"B: teszt, teljes adatos küszöb",0.5,op,koztes,,,,21.625
+"B: teszt, teljes adatos küszöb",0.5,op,hosszu_eletu,0.8115366099764525,0.012228752215497017,0.7419717918818368,362.125
+"B: teszt, teljes adatos küszöb",0.5,op+fazis,rovid_eletu,0.7398576423576424,0.011540606993482937,0.6815694305694306,25.25
+"B: teszt, teljes adatos küszöb",0.5,op+fazis,koztes,,,,20.75
+"B: teszt, teljes adatos küszöb",0.5,op+fazis,hosszu_eletu,0.8360473397051983,0.010511803599695103,0.7527449889219004,415.75
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype,rovid_eletu,0.7559485514485514,0.009018759414947753,0.7078031968031968,27.75
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype,koztes,,,,4.0
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype,hosszu_eletu,0.9403922282092572,0.010123745357272272,0.8882979836902875,274.125
+"B: teszt, teljes adatos küszöb",0.5,relativ,rovid_eletu,0.8207472527472527,0.012801442390788667,0.7355945720945721,22.625
+"B: teszt, teljes adatos küszöb",0.5,relativ,koztes,,,,20.0
+"B: teszt, teljes adatos küszöb",0.5,relativ,hosszu_eletu,0.9450318640283033,0.011150950594235425,0.8789320659419986,481.25
+"B: teszt, teljes adatos küszöb",0.5,op+fazis VAGY rel,rovid_eletu,0.8516190476190475,0.01161524950453633,0.7906641691641692,25.75
+"B: teszt, teljes adatos küszöb",0.5,op+fazis VAGY rel,koztes,,,,31.125
+"B: teszt, teljes adatos küszöb",0.5,op+fazis VAGY rel,hosszu_eletu,0.9613431596930472,0.006321428728055556,0.8643178684111342,517.25
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype VAGY rel,rovid_eletu,0.8609523809523809,0.009500813138484401,0.8148546453546454,27.875
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype VAGY rel,koztes,,,,20.0
+"B: teszt, teljes adatos küszöb",0.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.9583492331215344,0.008363995472340138,0.8817825833471137,511.375
+"B: teszt, teljes adatos küszöb",0.5,op+fazis ES rel,rovid_eletu,0.7069858474858475,0.01335751914136355,0.6177855477855478,22.125
+"B: teszt, teljes adatos küszöb",0.5,op+fazis ES rel,koztes,,,,9.625
+"B: teszt, teljes adatos küszöb",0.5,op+fazis ES rel,hosszu_eletu,0.8197360440404543,0.013263706300409121,0.7673591864527647,379.75
+"B: teszt, teljes adatos küszöb",0.5,ML,rovid_eletu,0.7504858474858475,0.011024697972852061,0.6795474525474525,20.0
+"B: teszt, teljes adatos küszöb",0.5,ML,koztes,,,,2.0
+"B: teszt, teljes adatos küszöb",0.5,ML,hosszu_eletu,0.9482263113966013,0.009306337188465868,0.8892254454020445,455.375
+"B: teszt, teljes adatos küszöb",0.5,ML csoport,rovid_eletu,0.7870243090243091,0.011795650058161376,0.7386573426573426,15.0
+"B: teszt, teljes adatos küszöb",0.5,ML csoport,koztes,,,,3.125
+"B: teszt, teljes adatos küszöb",0.5,ML csoport,hosszu_eletu,0.9162195938304759,0.009820660358806901,0.870788613375445,232.125
+"B: teszt, teljes adatos küszöb",1.0,globalis,rovid_eletu,0.5640977355977356,0.010321744349859415,0.17435780885780888,134.0
+"B: teszt, teljes adatos küszöb",1.0,globalis,koztes,,,,14.875
+"B: teszt, teljes adatos küszöb",1.0,globalis,hosszu_eletu,0.7016837577344823,0.01540495752760778,0.6745856764841023,181.625
+"B: teszt, teljes adatos küszöb",1.0,op,rovid_eletu,0.5374310689310688,0.012666823501929119,0.4247021312021312,43.625
+"B: teszt, teljes adatos küszöb",1.0,op,koztes,,,,18.25
+"B: teszt, teljes adatos küszöb",1.0,op,hosszu_eletu,0.7416778947725974,0.010885725367114789,0.7050795782664224,187.0
+"B: teszt, teljes adatos küszöb",1.0,op+fazis,rovid_eletu,0.667998334998335,0.016868655034201305,0.603472027972028,14.25
+"B: teszt, teljes adatos küszöb",1.0,op+fazis,koztes,,,,17.75
+"B: teszt, teljes adatos küszöb",1.0,op+fazis,hosszu_eletu,0.7562885113456702,0.01164560398088407,0.7108883870793541,207.25
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype,rovid_eletu,0.6922437562437562,0.014940060715017548,0.6370984015984016,15.625
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype,koztes,,,,2.875
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype,hosszu_eletu,0.8950260811545794,0.010533419696711972,0.8676935550336349,149.25
+"B: teszt, teljes adatos küszöb",1.0,relativ,rovid_eletu,0.7268901098901098,0.01784185541017704,0.6820304695304695,12.0
+"B: teszt, teljes adatos küszöb",1.0,relativ,koztes,,,,17.125
+"B: teszt, teljes adatos küszöb",1.0,relativ,hosszu_eletu,0.8459709856864406,0.015142422593100417,0.7996166990782183,203.375
+"B: teszt, teljes adatos küszöb",1.0,op+fazis VAGY rel,rovid_eletu,0.7630402930402931,0.013029913014701903,0.6930231435231435,18.625
+"B: teszt, teljes adatos küszöb",1.0,op+fazis VAGY rel,koztes,,,,28.375
+"B: teszt, teljes adatos küszöb",1.0,op+fazis VAGY rel,hosszu_eletu,0.8797090922131527,0.010467740830458842,0.83039430160276,233.75
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype VAGY rel,rovid_eletu,0.7725714285714286,0.012933248688455152,0.708554279054279,19.75
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype VAGY rel,koztes,,,,17.125
+"B: teszt, teljes adatos küszöb",1.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.9031073301363156,0.01010324930805235,0.873356970146388,227.25
+"B: teszt, teljes adatos küszöb",1.0,op+fazis ES rel,rovid_eletu,0.6258481518481519,0.019168765236643303,0.5943218448218448,7.625
+"B: teszt, teljes adatos küszöb",1.0,op+fazis ES rel,koztes,,,,6.5
+"B: teszt, teljes adatos küszöb",1.0,op+fazis ES rel,hosszu_eletu,0.7201694524380057,0.014345538421205601,0.6731167369357649,176.875
+"B: teszt, teljes adatos küszöb",1.0,ML,rovid_eletu,0.5475397935397935,0.016333331268118326,0.5190995670995671,3.375
+"B: teszt, teljes adatos küszöb",1.0,ML,koztes,,,,0.375
+"B: teszt, teljes adatos küszöb",1.0,ML,hosszu_eletu,0.870626902284511,0.011988488253045642,0.8383598295479855,202.625
+"B: teszt, teljes adatos küszöb",1.0,ML csoport,rovid_eletu,0.6113035298035298,0.020499142895215684,0.5379438894438894,7.5
+"B: teszt, teljes adatos küszöb",1.0,ML csoport,koztes,,,,1.875
+"B: teszt, teljes adatos küszöb",1.0,ML csoport,hosszu_eletu,0.8565966150776869,0.012976945676436827,0.8318394695865337,69.75
+"B: teszt, teljes adatos küszöb",1.5,globalis,rovid_eletu,0.5567167832167832,0.01035423232454889,0.18131751581751582,127.0
+"B: teszt, teljes adatos küszöb",1.5,globalis,koztes,,,,7.625
+"B: teszt, teljes adatos küszöb",1.5,globalis,hosszu_eletu,0.6324039114956157,0.02091997069118135,0.5912185286579339,129.5
+"B: teszt, teljes adatos küszöb",1.5,op,rovid_eletu,0.5333834498834499,0.01266942777744317,0.4130208125208125,33.25
+"B: teszt, teljes adatos küszöb",1.5,op,koztes,,,,12.25
+"B: teszt, teljes adatos küszöb",1.5,op,hosszu_eletu,0.6896489252829833,0.015946225434950365,0.6668464789532381,73.25
+"B: teszt, teljes adatos küszöb",1.5,op+fazis,rovid_eletu,0.6212514152514153,0.01900641884447639,0.5498533133533133,8.875
+"B: teszt, teljes adatos küszöb",1.5,op+fazis,koztes,,,,13.125
+"B: teszt, teljes adatos küszöb",1.5,op+fazis,hosszu_eletu,0.7098012120313469,0.013862249269586076,0.6852971611467364,94.0
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype,rovid_eletu,0.6495444555444555,0.017506980007107608,0.5802489177489177,10.0
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype,koztes,,,,2.375
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype,hosszu_eletu,0.8651084438194008,0.012167882722604285,0.8415417745187236,68.625
+"B: teszt, teljes adatos küszöb",1.5,relativ,rovid_eletu,0.6540842490842491,0.01813214425208391,0.6023601398601398,7.25
+"B: teszt, teljes adatos küszöb",1.5,relativ,koztes,,,,11.125
+"B: teszt, teljes adatos küszöb",1.5,relativ,hosszu_eletu,0.7110804002252028,0.01665386152469977,0.6384741620083324,84.875
+"B: teszt, teljes adatos küszöb",1.5,op+fazis VAGY rel,rovid_eletu,0.7263589743589745,0.014742095303712255,0.6530084915084915,13.25
+"B: teszt, teljes adatos küszöb",1.5,op+fazis VAGY rel,koztes,,,,21.25
+"B: teszt, teljes adatos küszöb",1.5,op+fazis VAGY rel,hosszu_eletu,0.7728281293317526,0.013008055568823736,0.7436591754489056,115.0
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype VAGY rel,rovid_eletu,0.7405567765567767,0.013385851999481878,0.6679279054279055,13.875
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype VAGY rel,koztes,,,,11.125
+"B: teszt, teljes adatos küszöb",1.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.8684340530945354,0.01215301223840002,0.8438257171271915,105.25
+"B: teszt, teljes adatos küszöb",1.5,op+fazis ES rel,rovid_eletu,0.5269290709290709,0.01932671189147406,0.4932049617049617,2.875
+"B: teszt, teljes adatos küszöb",1.5,op+fazis ES rel,koztes,,,,3.0
+"B: teszt, teljes adatos küszöb",1.5,op+fazis ES rel,hosszu_eletu,0.6420514987978131,0.01794078578997318,0.574110163579179,63.875
+"B: teszt, teljes adatos küszöb",1.5,ML,rovid_eletu,0.30780619380619384,0.01760957511044222,0.29694172494172494,1.25
+"B: teszt, teljes adatos küszöb",1.5,ML,koztes,,,,0.125
+"B: teszt, teljes adatos küszöb",1.5,ML,hosszu_eletu,0.7247014596842808,0.01570404079294578,0.687511888134077,75.875
+"B: teszt, teljes adatos küszöb",1.5,ML csoport,rovid_eletu,0.4157042957042957,0.02068897738608234,0.3889350649350649,2.875
+"B: teszt, teljes adatos küszöb",1.5,ML csoport,koztes,,,,1.75
+"B: teszt, teljes adatos küszöb",1.5,ML csoport,hosszu_eletu,0.770472193568458,0.014411163788216256,0.7402333461372692,48.5
+"B: teszt, teljes adatos küszöb",2.0,globalis,rovid_eletu,0.5540501165501166,0.010421665521163232,0.17102447552447553,123.625
+"B: teszt, teljes adatos küszöb",2.0,globalis,koztes,,,,4.875
+"B: teszt, teljes adatos küszöb",2.0,globalis,hosszu_eletu,0.5492895446609214,0.02519001874794924,0.49315486729061186,107.75
+"B: teszt, teljes adatos küszöb",2.0,op,rovid_eletu,0.5200501165501166,0.013081047578896707,0.3562039627039627,32.75
+"B: teszt, teljes adatos küszöb",2.0,op,koztes,,,,6.125
+"B: teszt, teljes adatos küszöb",2.0,op,hosszu_eletu,0.6275327080049719,0.020101286514268606,0.5872203410403061,42.75
+"B: teszt, teljes adatos küszöb",2.0,op+fazis,rovid_eletu,0.5733325008325008,0.018802912085972835,0.47368165168165166,8.625
+"B: teszt, teljes adatos küszöb",2.0,op+fazis,koztes,,,,7.75
+"B: teszt, teljes adatos küszöb",2.0,op+fazis,hosszu_eletu,0.6519577359010768,0.017906721880296364,0.6142743371903792,49.875
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype,rovid_eletu,0.6096255411255411,0.01922297662111967,0.526941724941725,9.5
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype,koztes,,,,2.375
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype,hosszu_eletu,0.835080387156849,0.015627045582853136,0.8118355873447077,52.125
+"B: teszt, teljes adatos küszöb",2.0,relativ,rovid_eletu,0.6421708291708292,0.016869408640653467,0.5971133866133866,5.625
+"B: teszt, teljes adatos küszöb",2.0,relativ,koztes,,,,7.875
+"B: teszt, teljes adatos küszöb",2.0,relativ,hosszu_eletu,0.5881892525704995,0.017667995498067173,0.4857825293448107,36.625
+"B: teszt, teljes adatos küszöb",2.0,op+fazis VAGY rel,rovid_eletu,0.7111598401598401,0.014422175094708483,0.6412452547452547,11.5
+"B: teszt, teljes adatos küszöb",2.0,op+fazis VAGY rel,koztes,,,,13.5
+"B: teszt, teljes adatos küszöb",2.0,op+fazis VAGY rel,hosszu_eletu,0.6845093653061544,0.01631344535634762,0.6483912223273792,52.875
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype VAGY rel,rovid_eletu,0.7205884115884116,0.012933939586854582,0.6567763902763903,12.0
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype VAGY rel,koztes,,,,7.875
+"B: teszt, teljes adatos küszöb",2.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.8370652743428856,0.014208246514463611,0.8138204745307445,54.375
+"B: teszt, teljes adatos küszöb",2.0,op+fazis ES rel,rovid_eletu,0.4642006327006327,0.021492752588477982,0.4251431901431902,2.75
+"B: teszt, teljes adatos küszöb",2.0,op+fazis ES rel,koztes,,,,2.125
+"B: teszt, teljes adatos küszöb",2.0,op+fazis ES rel,hosszu_eletu,0.5476019088797075,0.019187779960346027,0.4521616759538423,33.625
+"B: teszt, teljes adatos küszöb",2.0,ML,rovid_eletu,0.08503746253746254,0.013870621130066336,0.08098984348984348,0.5
+"B: teszt, teljes adatos küszöb",2.0,ML,koztes,,,,0.0
+"B: teszt, teljes adatos küszöb",2.0,ML,hosszu_eletu,0.6044342615525774,0.017042777970533055,0.5375235700729204,44.75
+"B: teszt, teljes adatos küszöb",2.0,ML csoport,rovid_eletu,0.25211888111888114,0.018655834658784856,0.22945221445221448,1.875
+"B: teszt, teljes adatos küszöb",2.0,ML csoport,koztes,,,,1.75
+"B: teszt, teljes adatos küszöb",2.0,ML csoport,hosszu_eletu,0.6896567263783655,0.015776215749591413,0.6372421167570468,37.375
+"B: teszt, teljes adatos küszöb",3.0,globalis,rovid_eletu,0.5493834498834499,0.009795840006923085,0.12258125208125208,120.375
+"B: teszt, teljes adatos küszöb",3.0,globalis,koztes,,,,4.625
+"B: teszt, teljes adatos küszöb",3.0,globalis,hosszu_eletu,0.4245385494320402,0.02797033446354848,0.31486330768783294,98.875
+"B: teszt, teljes adatos küszöb",3.0,op,rovid_eletu,0.48805011655011654,0.009228828333633038,0.25513436563436565,32.375
+"B: teszt, teljes adatos küszöb",3.0,op,koztes,,,,2.75
+"B: teszt, teljes adatos küszöb",3.0,op,hosszu_eletu,0.46167578476736393,0.024056086682589402,0.3898962661272131,30.0
+"B: teszt, teljes adatos küszöb",3.0,op+fazis,rovid_eletu,0.4535639360639361,0.019682292967120072,0.3312940392940393,8.375
+"B: teszt, teljes adatos küszöb",3.0,op+fazis,koztes,,,,2.25
+"B: teszt, teljes adatos küszöb",3.0,op+fazis,hosszu_eletu,0.49394834773801544,0.02830354502079012,0.4368513687804043,31.25
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype,rovid_eletu,0.4950950715950716,0.019993620139078808,0.3795394605394605,8.875
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype,koztes,,,,2.25
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype,hosszu_eletu,0.7313668619749955,0.013000385624356622,0.6949244745758988,39.875
+"B: teszt, teljes adatos küszöb",3.0,relativ,rovid_eletu,0.6248613053613054,0.01598824623056451,0.5838038628038629,4.0
+"B: teszt, teljes adatos küszöb",3.0,relativ,koztes,,,,5.0
+"B: teszt, teljes adatos küszöb",3.0,relativ,hosszu_eletu,0.3933505388128077,0.02405381514852207,0.279854750331387,25.125
+"B: teszt, teljes adatos küszöb",3.0,op+fazis VAGY rel,rovid_eletu,0.6978979353979354,0.015388871824667995,0.6318807858807859,9.875
+"B: teszt, teljes adatos küszöb",3.0,op+fazis VAGY rel,koztes,,,,5.25
+"B: teszt, teljes adatos küszöb",3.0,op+fazis VAGY rel,hosszu_eletu,0.5115722292496405,0.027210435845151395,0.4532847741015532,31.625
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype VAGY rel,rovid_eletu,0.6998979353979353,0.015807110275567988,0.6312141192141192,10.125
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype VAGY rel,koztes,,,,5.0
+"B: teszt, teljes adatos küszöb",3.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.7325573381654716,0.013012204514338701,0.6949244745758988,40.0
+"B: teszt, teljes adatos küszöb",3.0,op+fazis ES rel,rovid_eletu,0.3144320679320679,0.020058652503506993,0.2740889110889111,2.5
+"B: teszt, teljes adatos küszöb",3.0,op+fazis ES rel,koztes,,,,2.0
+"B: teszt, teljes adatos küszöb",3.0,op+fazis ES rel,hosszu_eletu,0.36820681603134126,0.021783861690660065,0.2559015037403968,24.75
+"B: teszt, teljes adatos küszöb",3.0,ML,rovid_eletu,0.009828504828504827,0.005644248775067551,0.009828504828504827,0.0
+"B: teszt, teljes adatos küszöb",3.0,ML,koztes,,,,0.0
+"B: teszt, teljes adatos küszöb",3.0,ML,hosszu_eletu,0.3962281194059055,0.025498067616312754,0.3056489975911515,24.375
+"B: teszt, teljes adatos küszöb",3.0,ML csoport,rovid_eletu,0.10061971361971363,0.01252447486277928,0.09590542790542791,0.5
+"B: teszt, teljes adatos küszöb",3.0,ML csoport,koztes,,,,0.625
+"B: teszt, teljes adatos küszöb",3.0,ML csoport,hosszu_eletu,0.49787946673285255,0.016703843150670094,0.44106908389517085,17.0
+"B: teszt, teljes adatos küszöb",5.0,globalis,rovid_eletu,0.5293358308358308,0.008830619718422826,0.08930286380286381,116.0
+"B: teszt, teljes adatos küszöb",5.0,globalis,koztes,,,,4.625
+"B: teszt, teljes adatos küszöb",5.0,globalis,hosszu_eletu,0.25312982728212613,0.019294345722766316,0.06202601410934744,92.125
+"B: teszt, teljes adatos küszöb",5.0,op,rovid_eletu,0.4527167832167832,0.006561668238339468,0.1382772227772228,31.875
+"B: teszt, teljes adatos küszöb",5.0,op,koztes,,,,2.625
+"B: teszt, teljes adatos küszöb",5.0,op,hosszu_eletu,0.23373024136080106,0.024454088220274187,0.10841015834675254,24.125
+"B: teszt, teljes adatos küszöb",5.0,op+fazis,rovid_eletu,0.2619329004329004,0.015104040008341682,0.13084615384615386,7.875
+"B: teszt, teljes adatos küszöb",5.0,op+fazis,koztes,,,,1.875
+"B: teszt, teljes adatos küszöb",5.0,op+fazis,hosszu_eletu,0.26058836487840736,0.023827710163167093,0.14568494853102548,25.125
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype,rovid_eletu,0.2953687978687979,0.01333702928886513,0.16628205128205129,8.125
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype,koztes,,,,2.125
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype,hosszu_eletu,0.5448656893571936,0.024405460350532995,0.45659587089340964,29.5
+"B: teszt, teljes adatos küszöb",5.0,relativ,rovid_eletu,0.45534748584748586,0.019015971218699582,0.4209567099567099,2.75
+"B: teszt, teljes adatos küszöb",5.0,relativ,koztes,,,,3.25
+"B: teszt, teljes adatos küszöb",5.0,relativ,hosszu_eletu,0.30874676914188404,0.021006283133561572,0.17954661558109836,23.125
+"B: teszt, teljes adatos küszöb",5.0,op+fazis VAGY rel,rovid_eletu,0.54637678987679,0.017815846129578337,0.44139260739260744,8.75
+"B: teszt, teljes adatos küszöb",5.0,op+fazis VAGY rel,koztes,,,,3.25
+"B: teszt, teljes adatos küszöb",5.0,op+fazis VAGY rel,hosszu_eletu,0.3759455077355502,0.024557164881272776,0.2631640049684153,26.0
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype VAGY rel,rovid_eletu,0.554479353979354,0.017118644924447913,0.44816183816183813,8.875
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype VAGY rel,koztes,,,,3.25
+"B: teszt, teljes adatos küszöb",5.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.549002252028239,0.023939552781140624,0.45954195737397885,30.25
+"B: teszt, teljes adatos küszöb",5.0,op+fazis ES rel,rovid_eletu,0.1332772227772228,0.015109793319753798,0.10231501831501832,1.875
+"B: teszt, teljes adatos küszöb",5.0,op+fazis ES rel,koztes,,,,1.875
+"B: teszt, teljes adatos küszöb",5.0,op+fazis ES rel,hosszu_eletu,0.1933896262847412,0.022812410100075314,0.06345644803259745,22.25
+"B: teszt, teljes adatos küszöb",5.0,ML,rovid_eletu,0.0,0.0,0.0,0.0
+"B: teszt, teljes adatos küszöb",5.0,ML,koztes,,,,0.0
+"B: teszt, teljes adatos küszöb",5.0,ML,hosszu_eletu,0.11417039165602383,0.017638865636620156,0.11178943927507146,2.0
+"B: teszt, teljes adatos küszöb",5.0,ML csoport,rovid_eletu,0.006761904761904762,0.0035852380902448703,0.0027142857142857142,0.25
+"B: teszt, teljes adatos küszöb",5.0,ML csoport,koztes,,,,0.0
+"B: teszt, teljes adatos küszöb",5.0,ML csoport,hosszu_eletu,0.2658906445485031,0.013193509100303646,0.20090896541452513,7.25
+"C: teszt, tanító küszöb",0.5,globalis,rovid_eletu,0.5667644022644023,0.010386087119557246,0.20679370629370628,139.125
+"C: teszt, tanító küszöb",0.5,globalis,koztes,,,,21.625
+"C: teszt, tanító küszöb",0.5,globalis,hosszu_eletu,0.7764694146109689,0.01276593545524584,0.7234762796410098,331.125
+"C: teszt, tanító küszöb",0.5,op,rovid_eletu,0.5427644022644023,0.013390893317052158,0.47384498834498834,50.25
+"C: teszt, tanító küszöb",0.5,op,koztes,,,,21.625
+"C: teszt, tanító küszöb",0.5,op,hosszu_eletu,0.811227968001144,0.012036471807343312,0.7431409824188435,358.75
+"C: teszt, tanító küszöb",0.5,op+fazis,rovid_eletu,0.9262857142857144,0.008119858841281613,0.8778118548118549,28.75
+"C: teszt, tanító küszöb",0.5,op+fazis,koztes,,,,20.75
+"C: teszt, tanító küszöb",0.5,op+fazis,hosszu_eletu,0.832203910890505,0.010228586379280754,0.7531090116063254,406.75
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype,rovid_eletu,0.9353333333333333,0.006891448383229272,0.8875737595737595,33.5
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype,koztes,,,,4.0
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype,hosszu_eletu,0.9415533606060217,0.010169842054905084,0.8903756272047127,277.5
+"C: teszt, tanító küszöb",0.5,relativ,rovid_eletu,0.9127857142857143,0.007438143986567636,0.8666879786879786,32.5
+"C: teszt, tanító küszöb",0.5,relativ,koztes,,,,7.375
+"C: teszt, tanító küszöb",0.5,relativ,hosszu_eletu,0.948651957217362,0.011686534349617288,0.8778831013369993,500.625
+"C: teszt, tanító küszöb",0.5,op+fazis VAGY rel,rovid_eletu,0.938952380952381,0.007211345187633474,0.8851928071928071,35.125
+"C: teszt, tanító küszöb",0.5,op+fazis VAGY rel,koztes,,,,24.0
+"C: teszt, tanító küszöb",0.5,op+fazis VAGY rel,hosszu_eletu,0.9625462669306373,0.006444194996177821,0.8659334875195694,532.875
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype VAGY rel,rovid_eletu,0.9400000000000001,0.006949879043080548,0.8889070929070929,39.0
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype VAGY rel,koztes,,,,7.75
+"C: teszt, tanító küszöb",0.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.9598720052621227,0.008681837137829601,0.8822424031675655,524.25
+"C: teszt, tanító küszöb",0.5,op+fazis ES rel,rovid_eletu,0.8927857142857143,0.008595118837820525,0.8472044622044622,26.125
+"C: teszt, tanító küszöb",0.5,op+fazis ES rel,koztes,,,,4.125
+"C: teszt, tanító küszöb",0.5,op+fazis ES rel,hosszu_eletu,0.81830960117723,0.01337907313277669,0.7650586254237554,374.5
+"C: teszt, tanító küszöb",0.5,ML,rovid_eletu,0.8358173493173494,0.011641010105115417,0.7711793206793207,28.25
+"C: teszt, tanító küszöb",0.5,ML,koztes,,,,4.0
+"C: teszt, tanító küszöb",0.5,ML,hosszu_eletu,0.9465713547631964,0.009574528543542068,0.8932544161120498,346.625
+"C: teszt, tanító küszöb",0.5,ML csoport,rovid_eletu,0.8596073926073926,0.009073462914826606,0.8210902430902431,18.5
+"C: teszt, tanító küszöb",0.5,ML csoport,koztes,,,,3.375
+"C: teszt, tanító küszöb",0.5,ML csoport,hosszu_eletu,0.9183953297059244,0.009704844507573907,0.8688827374825001,199.875
+"C: teszt, tanító küszöb",1.0,globalis,rovid_eletu,0.5647644022644023,0.01052309705974079,0.17564352314352313,135.625
+"C: teszt, tanító küszöb",1.0,globalis,koztes,,,,16.625
+"C: teszt, tanító küszöb",1.0,globalis,hosszu_eletu,0.7161114960427805,0.013930096626192951,0.6861213340470587,202.625
+"C: teszt, tanító küszöb",1.0,op,rovid_eletu,0.5367644022644023,0.012614000595711368,0.4192735597735598,42.625
+"C: teszt, tanító küszöb",1.0,op,koztes,,,,18.375
+"C: teszt, tanító küszöb",1.0,op,hosszu_eletu,0.7425729565009924,0.010640119531183777,0.703593687613865,188.625
+"C: teszt, tanító küszöb",1.0,op+fazis,rovid_eletu,0.8955714285714287,0.010743708181865146,0.8706568431568431,10.5
+"C: teszt, tanító küszöb",1.0,op+fazis,koztes,,,,17.75
+"C: teszt, tanító küszöb",1.0,op+fazis,hosszu_eletu,0.7540272907654841,0.011334860847257757,0.7089247855467871,205.125
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype,rovid_eletu,0.9162857142857144,0.007184593002264442,0.8928546453546453,15.5
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype,koztes,,,,2.5
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype,hosszu_eletu,0.8956970419704678,0.010158192233812384,0.8683645158495233,157.75
+"C: teszt, tanító küszöb",1.0,relativ,rovid_eletu,0.8043186813186814,0.014079978245141097,0.7621257076257076,11.125
+"C: teszt, tanító küszöb",1.0,relativ,koztes,,,,5.0
+"C: teszt, tanító küszöb",1.0,relativ,hosszu_eletu,0.8441073440945379,0.015801519955747988,0.795818533676792,196.125
+"C: teszt, tanító küszöb",1.0,op+fazis VAGY rel,rovid_eletu,0.9102857142857144,0.00924781168994219,0.875473692973693,17.25
+"C: teszt, tanító küszöb",1.0,op+fazis VAGY rel,koztes,,,,20.125
+"C: teszt, tanító küszöb",1.0,op+fazis VAGY rel,hosszu_eletu,0.878276028982863,0.010977828888483842,0.8292588574200893,227.25
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype VAGY rel,rovid_eletu,0.9182857142857144,0.00745726601203612,0.8868546453546454,21.875
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype VAGY rel,koztes,,,,5.0
+"C: teszt, tanító küszöb",1.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.9027964835754692,0.010254376480316109,0.8733437426331605,219.625
+"C: teszt, tanító küszöb",1.0,op+fazis ES rel,rovid_eletu,0.7822710622710622,0.014427437594208944,0.755411421911422,4.375
+"C: teszt, tanító küszöb",1.0,op+fazis ES rel,koztes,,,,2.625
+"C: teszt, tanító küszöb",1.0,op+fazis ES rel,hosszu_eletu,0.7160887646073177,0.014972426089264693,0.6671015252955532,174.0
+"C: teszt, tanító küszöb",1.0,ML,rovid_eletu,0.727994338994339,0.012746009851931538,0.6577226107226107,10.625
+"C: teszt, tanító küszöb",1.0,ML,koztes,,,,3.125
+"C: teszt, tanító küszöb",1.0,ML,hosszu_eletu,0.8530514382613333,0.010970750556565876,0.8186655044476133,159.375
+"C: teszt, tanító küszöb",1.0,ML csoport,rovid_eletu,0.7584961704961705,0.021300412725203725,0.7178508158508159,7.875
+"C: teszt, tanító küszöb",1.0,ML csoport,koztes,,,,2.375
+"C: teszt, tanító küszöb",1.0,ML csoport,hosszu_eletu,0.8656879077250142,0.012922517550265617,0.8400261219614042,65.75
+"C: teszt, tanító küszöb",1.5,globalis,rovid_eletu,0.5607644022644023,0.01034985299859299,0.18993656343656343,128.25
+"C: teszt, tanító küszöb",1.5,globalis,koztes,,,,9.875
+"C: teszt, tanító küszöb",1.5,globalis,hosszu_eletu,0.650154720411467,0.016713939413368965,0.603761004240452,141.0
+"C: teszt, tanító küszöb",1.5,op,rovid_eletu,0.5334310689310688,0.012202894046116488,0.39434681984681985,33.375
+"C: teszt, tanító küszöb",1.5,op,koztes,,,,12.5
+"C: teszt, tanító küszöb",1.5,op,hosszu_eletu,0.6930814649655229,0.01603505436696468,0.6702790186357778,75.5
+"C: teszt, tanító küszöb",1.5,op+fazis,rovid_eletu,0.8538095238095238,0.012349809762485849,0.815561605061605,9.0
+"C: teszt, tanító küszöb",1.5,op+fazis,koztes,,,,13.25
+"C: teszt, tanító küszöb",1.5,op+fazis,hosszu_eletu,0.7098012120313469,0.013862249269586076,0.6852971611467364,94.375
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype,rovid_eletu,0.8959523809523811,0.0073626304732330675,0.8671879786879787,12.75
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype,koztes,,,,2.25
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype,hosszu_eletu,0.8690914523151531,0.011826603821039124,0.8467152592049519,70.0
+"C: teszt, tanító küszöb",1.5,relativ,rovid_eletu,0.7993186813186813,0.014083616010288588,0.7577923742923743,10.25
+"C: teszt, tanító küszöb",1.5,relativ,koztes,,,,4.375
+"C: teszt, tanító küszöb",1.5,relativ,hosszu_eletu,0.6702370796439387,0.017474763142796203,0.5991486985699255,64.375
+"C: teszt, tanító küszöb",1.5,op+fazis VAGY rel,rovid_eletu,0.8906190476190476,0.010079886289157191,0.8491403596403597,16.125
+"C: teszt, tanító küszöb",1.5,op+fazis VAGY rel,koztes,,,,15.25
+"C: teszt, tanító küszöb",1.5,op+fazis VAGY rel,hosszu_eletu,0.7520565404111131,0.01150634718176802,0.7252486976393773,103.375
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype VAGY rel,rovid_eletu,0.9066190476190477,0.00869604252263957,0.8691879786879786,19.25
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype VAGY rel,koztes,,,,4.375
+"C: teszt, tanító küszöb",1.5,op+fazis+ctype VAGY rel,hosszu_eletu,0.8703071905998568,0.012032530282569115,0.8479309974896557,85.625
+"C: teszt, tanító küszöb",1.5,op+fazis ES rel,rovid_eletu,0.7504139194139194,0.016861524275074397,0.7201183816183816,3.125
+"C: teszt, tanító küszöb",1.5,op+fazis ES rel,koztes,,,,2.375
+"C: teszt, tanító küszöb",1.5,op+fazis ES rel,hosszu_eletu,0.6245591322165536,0.018874937600628163,0.5580066858868082,55.375
+"C: teszt, tanító küszöb",1.5,ML,rovid_eletu,0.5260777555777556,0.01644489125184498,0.47194888444888444,4.375
+"C: teszt, tanító küszöb",1.5,ML,koztes,,,,1.875
+"C: teszt, tanító küszöb",1.5,ML,hosszu_eletu,0.7163679640135163,0.014816410370238578,0.6758351384950585,63.0
+"C: teszt, tanító küszöb",1.5,ML csoport,rovid_eletu,0.5648679653679654,0.014950540838837284,0.5121346986346986,4.875
+"C: teszt, tanító küszöb",1.5,ML csoport,koztes,,,,2.125
+"C: teszt, tanító küszöb",1.5,ML csoport,hosszu_eletu,0.7805646064076224,0.014543212783823308,0.7486778312868393,48.375
+"C: teszt, tanító küszöb",2.0,globalis,rovid_eletu,0.5540501165501166,0.010421665521163232,0.17635780885780886,124.5
+"C: teszt, tanító küszöb",2.0,globalis,koztes,,,,5.625
+"C: teszt, tanító küszöb",2.0,globalis,hosszu_eletu,0.5848792420537798,0.027691156024740694,0.5305104376993433,111.875
+"C: teszt, tanító küszöb",2.0,op,rovid_eletu,0.5167644022644022,0.011041939216146317,0.31152997002997,32.5
+"C: teszt, tanító küszöb",2.0,op,koztes,,,,6.625
+"C: teszt, tanító küszöb",2.0,op,hosszu_eletu,0.6293191824925958,0.020300483941928273,0.5798798314009458,44.125
+"C: teszt, tanító küszöb",2.0,op+fazis,rovid_eletu,0.7638260073260074,0.014205549471237809,0.6785634365634365,8.5
+"C: teszt, tanító küszöb",2.0,op+fazis,koztes,,,,8.0
+"C: teszt, tanító küszöb",2.0,op+fazis,hosszu_eletu,0.6519577359010768,0.017906721880296364,0.6163576705237125,50.25
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype,rovid_eletu,0.8361190476190477,0.013992838519205509,0.7738711288711289,10.625
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype,koztes,,,,2.125
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype,hosszu_eletu,0.8439804693196746,0.015085670218232672,0.820427027532225,53.25
+"C: teszt, tanító küszöb",2.0,relativ,rovid_eletu,0.7903901098901099,0.015772304934542677,0.7521495171495172,9.25
+"C: teszt, tanító küszöb",2.0,relativ,koztes,,,,2.75
+"C: teszt, tanító küszöb",2.0,relativ,hosszu_eletu,0.520094074350696,0.019060096871953317,0.4134732858692754,31.875
+"C: teszt, tanító küszöb",2.0,op+fazis VAGY rel,rovid_eletu,0.8539212454212454,0.011660913490636367,0.8061971361971363,15.0
+"C: teszt, tanító küszöb",2.0,op+fazis VAGY rel,koztes,,,,8.625
+"C: teszt, tanító küszöb",2.0,op+fazis VAGY rel,hosszu_eletu,0.6712733758273488,0.016199747752018608,0.638054262830937,52.25
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype VAGY rel,rovid_eletu,0.8734523809523809,0.009769162006835056,0.8298711288711289,16.375
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype VAGY rel,koztes,,,,2.75
+"C: teszt, tanító küszöb",2.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.8439804693196746,0.015085670218232672,0.820427027532225,54.125
+"C: teszt, tanító küszöb",2.0,op+fazis ES rel,rovid_eletu,0.6915805860805861,0.019580248378530157,0.6512374292374292,2.75
+"C: teszt, tanító küszöb",2.0,op+fazis ES rel,koztes,,,,2.125
+"C: teszt, tanító küszöb",2.0,op+fazis ES rel,hosszu_eletu,0.4939331963291858,0.02247262688040527,0.3808838364191937,29.875
+"C: teszt, tanító küszöb",2.0,ML,rovid_eletu,0.3157121212121212,0.017246281339617746,0.27805211455211454,2.625
+"C: teszt, tanító küszöb",2.0,ML,koztes,,,,0.75
+"C: teszt, tanító küszöb",2.0,ML,hosszu_eletu,0.5734796840234746,0.017083242590305962,0.5152693893692144,44.0
+"C: teszt, tanító küszöb",2.0,ML csoport,rovid_eletu,0.4128799533799533,0.01969495304084039,0.37219430569430567,3.5
+"C: teszt, tanító küszöb",2.0,ML csoport,koztes,,,,2.125
+"C: teszt, tanító küszöb",2.0,ML csoport,hosszu_eletu,0.7160616299756104,0.013678811674299953,0.6777721419865973,37.75
+"C: teszt, tanító küszöb",3.0,globalis,rovid_eletu,0.5507167832167832,0.009941563934938934,0.14544572094572095,120.75
+"C: teszt, tanító küszöb",3.0,globalis,koztes,,,,4.625
+"C: teszt, tanító küszöb",3.0,globalis,hosszu_eletu,0.45411018226641664,0.02724363319910158,0.35331390877617763,100.375
+"C: teszt, tanító küszöb",3.0,op,rovid_eletu,0.4854310689310689,0.008802555042157528,0.24425890775890777,26.75
+"C: teszt, tanító küszöb",3.0,op,koztes,,,,2.75
+"C: teszt, tanító küszöb",3.0,op,hosszu_eletu,0.4705854454742511,0.023214258595135144,0.40753608556425897,30.625
+"C: teszt, tanító küszöb",3.0,op+fazis,rovid_eletu,0.5283589743589744,0.02159359719423431,0.4860158175158175,2.75
+"C: teszt, tanító küszöb",3.0,op+fazis,koztes,,,,2.125
+"C: teszt, tanító küszöb",3.0,op+fazis,hosszu_eletu,0.49783138307220015,0.02653191609551145,0.44073440411458903,31.25
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype,rovid_eletu,0.6248498168498168,0.017598450438094552,0.5772758907758908,3.875
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype,koztes,,,,1.875
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype,hosszu_eletu,0.7355203011284346,0.014312688570074143,0.7002683899198142,39.875
+"C: teszt, tanító küszöb",3.0,relativ,rovid_eletu,0.4836919746919747,0.015251117886489992,0.4493011988011988,2.75
+"C: teszt, tanító küszöb",3.0,relativ,koztes,,,,0.375
+"C: teszt, tanító küszöb",3.0,relativ,hosszu_eletu,0.37622421606148493,0.02385117166873308,0.2593058085324452,25.125
+"C: teszt, tanító küszöb",3.0,op+fazis VAGY rel,rovid_eletu,0.6198351648351648,0.01935652610735558,0.5801110556110556,3.25
+"C: teszt, tanító küszöb",3.0,op+fazis VAGY rel,koztes,,,,2.25
+"C: teszt, tanító küszöb",3.0,op+fazis VAGY rel,hosszu_eletu,0.5142647883933491,0.025066734940885863,0.4559773332452618,31.625
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype VAGY rel,rovid_eletu,0.6722307692307693,0.017510046479881285,0.6272758907758907,4.25
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype VAGY rel,koztes,,,,2.0
+"C: teszt, tanító küszöb",3.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.7367107773189108,0.014253456207635845,0.7002683899198142,40.125
+"C: teszt, tanító küszöb",3.0,op+fazis ES rel,rovid_eletu,0.36468464868464867,0.016458759500609883,0.32834149184149186,2.25
+"C: teszt, tanító küszöb",3.0,op+fazis ES rel,koztes,,,,0.25
+"C: teszt, tanító küszöb",3.0,op+fazis ES rel,hosszu_eletu,0.3522709694704947,0.0226301037936255,0.2365430381319312,24.75
+"C: teszt, tanító küszöb",3.0,ML,rovid_eletu,0.07277788877788878,0.016005799284889745,0.06095670995670995,0.875
+"C: teszt, tanító küszöb",3.0,ML,koztes,,,,0.375
+"C: teszt, tanító küszöb",3.0,ML,hosszu_eletu,0.3679795799851397,0.030543423401883478,0.2727377597576873,24.625
+"C: teszt, tanító küszöb",3.0,ML csoport,rovid_eletu,0.20985048285048286,0.020880349752607476,0.1758241758241758,2.75
+"C: teszt, tanító küszöb",3.0,ML csoport,koztes,,,,1.5
+"C: teszt, tanító küszöb",3.0,ML csoport,hosszu_eletu,0.5415541008494531,0.017238167976653642,0.48246197198002544,18.5
+"C: teszt, tanító küszöb",5.0,globalis,rovid_eletu,0.5320501165501166,0.009891030100655441,0.07782667332667333,117.125
+"C: teszt, tanító küszöb",5.0,globalis,koztes,,,,4.625
+"C: teszt, tanító küszöb",5.0,globalis,hosszu_eletu,0.2589830018853007,0.01972258027861134,0.0765597442680776,94.375
+"C: teszt, tanító küszöb",5.0,op,rovid_eletu,0.4520501165501165,0.006295985452440643,0.148515318015318,26.25
+"C: teszt, tanító küszöb",5.0,op,koztes,,,,2.625
+"C: teszt, tanító küszöb",5.0,op,hosszu_eletu,0.24120047945603917,0.022002063634760642,0.12188238056897478,24.375
+"C: teszt, tanító küszöb",5.0,op+fazis,rovid_eletu,0.3661754911754912,0.019688459552066367,0.326499000999001,2.375
+"C: teszt, tanító küszöb",5.0,op+fazis,koztes,,,,1.875
+"C: teszt, tanító küszöb",5.0,op+fazis,hosszu_eletu,0.2638621744022169,0.022602374459897098,0.15119090091197787,25.375
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype,rovid_eletu,0.4316040626040626,0.01760446084082959,0.3879275724275725,2.875
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype,koztes,,,,1.875
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype,hosszu_eletu,0.5538237698407613,0.02428011946810858,0.46555395137697736,30.0
+"C: teszt, tanító küszöb",5.0,relativ,rovid_eletu,0.3077788877788878,0.012453135915718002,0.27610239760239763,2.375
+"C: teszt, tanító küszöb",5.0,relativ,koztes,,,,0.125
+"C: teszt, tanító küszöb",5.0,relativ,hosszu_eletu,0.303568539804172,0.01904032264593088,0.17436838624338624,22.75
+"C: teszt, tanító küszöb",5.0,op+fazis VAGY rel,rovid_eletu,0.40955644355644355,0.016170259251097472,0.3738799533799534,2.75
+"C: teszt, tanító küszöb",5.0,op+fazis VAGY rel,koztes,,,,1.875
+"C: teszt, tanító küszöb",5.0,op+fazis VAGY rel,hosszu_eletu,0.37802884106888357,0.023123949477751277,0.26609059227000254,26.0
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype VAGY rel,rovid_eletu,0.46365168165168164,0.014095676028261356,0.4239751914751915,3.125
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype VAGY rel,koztes,,,,1.875
+"C: teszt, tanító küszöb",5.0,op+fazis+ctype VAGY rel,hosszu_eletu,0.5562047222217137,0.02484971695194655,0.46674442756745355,30.375
+"C: teszt, tanító küszöb",5.0,op+fazis ES rel,rovid_eletu,0.26439793539793544,0.018839428168144566,0.22872144522144522,2.0
+"C: teszt, tanító küszöb",5.0,op+fazis ES rel,koztes,,,,0.125
+"C: teszt, tanító küszöb",5.0,op+fazis ES rel,hosszu_eletu,0.1894018731375053,0.021695018348639423,0.05946869488536155,22.125
+"C: teszt, tanító küszöb",5.0,ML,rovid_eletu,0.011876123876123875,0.006225733274903534,0.009161838161838161,0.125
+"C: teszt, tanító küszöb",5.0,ML,koztes,,,,0.0
+"C: teszt, tanító küszöb",5.0,ML,hosszu_eletu,0.11293031229094448,0.012972208121768669,0.11293031229094448,0.25
+"C: teszt, tanító küszöb",5.0,ML csoport,rovid_eletu,0.053399933399933396,0.009259601665642667,0.04868564768564769,0.375
+"C: teszt, tanító küszöb",5.0,ML csoport,koztes,,,,0.25
+"C: teszt, tanító küszöb",5.0,ML csoport,hosszu_eletu,0.28147010845411646,0.017170087305048442,0.2181231294965053,7.875

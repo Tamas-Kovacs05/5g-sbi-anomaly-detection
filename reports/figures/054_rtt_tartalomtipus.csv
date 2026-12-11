@@ -1,0 +1,7 @@
+﻿kör,tartalomtípus,tranzakció,medián,Q1,Q3,P90
+összesen,json,49529.0,9.331,7.302,12.229,13.973
+összesen,multipart,29526.0,6.261,5.59,6.748,7.262
+összesen,multipart_cella,810.0,20.298000000000002,18.41975,22.3905,47.27180000000005
+hosszú életű,json,47681.0,9.221,7.255,12.119,13.698
+hosszú életű,multipart,28623.0,6.239,5.571,6.717,7.165
+hosszú életű,multipart_cella,573.0,20.418,18.494,22.559,53.46240000000016

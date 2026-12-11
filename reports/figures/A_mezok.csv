@@ -1,0 +1,78 @@
+﻿mező,csoport,leírás,eredet,kérés %,válasz %
+cdr_id,rekord- és tranzakció-metaadat,a rekord sorszáma a nyers fájlban,fejléc,"100,0","100,0"
+cdr_type,rekord- és tranzakció-metaadat,a rekord típusa (kód),nyers,"100,0","100,0"
+cdr_type_label,rekord- és tranzakció-metaadat,a rekordtípus megnevezése,címke,"100,0","100,0"
+transaction_id,rekord- és tranzakció-metaadat,"a tranzakció azonosítója a rögzítőrendszerben (18–20 jegyű szám, szövegként tárolva)",nyers,"100,0","100,0"
+transaction,rekord- és tranzakció-metaadat,a tranzakció UUID formátumú azonosítója,nyers,"100,0","100,0"
+transaction_opening_reason,rekord- és tranzakció-metaadat,a tranzakció megnyitásának oka (kód),nyers,"100,0","100,0"
+transaction_opening_reason_label,rekord- és tranzakció-metaadat,a megnyitás okának megnevezése,címke,"100,0","100,0"
+transaction_closing_reason,rekord- és tranzakció-metaadat,a tranzakció lezárásának oka (kód),nyers,"100,0","100,0"
+transaction_closing_reason_label,rekord- és tranzakció-metaadat,a lezárás okának megnevezése,címke,"100,0","100,0"
+number_of_stored_messages,rekord- és tranzakció-metaadat,a rekordban tárolt üzenetek száma (1 vagy 2),nyers,"100,0","100,0"
+message_id,rekord- és tranzakció-metaadat,"az üzenet sorszáma a rekordon belül (1 = kérés, 2 = válasz)",fejléc,"100,0","100,0"
+start_date_time,időbélyeg és időtartam,"a tranzakció kezdete (nyers szöveg, 0,1 µs felbontás)",nyers,"100,0","100,0"
+end_date_time,időbélyeg és időtartam,a tranzakció vége (nyers szöveg),nyers,"100,0","100,0"
+total_duration,időbélyeg és időtartam,a tranzakció időtartama (nyers szöveg),nyers,"100,0","100,0"
+start_time,időbélyeg és időtartam,"a kezdet időbélyegként, µs felbontással",származtatott,"100,0","100,0"
+end_time,időbélyeg és időtartam,"a vég időbélyegként, µs felbontással",származtatott,"100,0","100,0"
+duration_ms,időbélyeg és időtartam,az időtartam ms-ban: a vizsgált válaszidő,származtatott,"100,0","100,0"
+date_time,időbélyeg és időtartam,az üzenet időbélyege,nyers,"100,0","100,0"
+date_time_relative_to_message,időbélyeg és időtartam,a viszonyítási üzenet sorszáma,nyers,"100,0","100,0"
+date_time_relative_offset,időbélyeg és időtartam,az üzenet késése a viszonyítási üzenethez képest,nyers,0,"100,0"
+http2_stream_id,HTTP/2-szintű mező,a HTTP/2-folyam azonosítója,nyers,"100,0","100,0"
+http2_method,HTTP/2-szintű mező,a HTTP-metódus,nyers,"100,0",0
+http2_path,HTTP/2-szintű mező,a hívott útvonal (nyers alakban előfizetői azonosítót is tartalmaz),nyers,"100,0",0
+path_normalized,HTTP/2-szintű mező,az útvonal az egyedi azonosítók helyén általános jelöléssel,származtatott,"100,0",0
+http2_user_agent,HTTP/2-szintű mező,a hívó fél User-Agent fejléce,nyers,"100,0",0
+http2_content_type,HTTP/2-szintű mező,az üzenettörzs tartalomtípusa (JSON vagy multipart),nyers,"100,0","96,1"
+http2_status_code,HTTP/2-szintű mező,a válasz HTTP-státuszkódja,nyers,"<0,1","100,0"
+http2_location,HTTP/2-szintű mező,a Location fejléc: a létrehozott kontextus hivatkozása,nyers,"8,4","5,1"
+interface,"interfész, link, pod és hálózati funkció",a rögzítési interfész (kód),nyers,"100,0","100,0"
+interface_label,"interfész, link, pod és hálózati funkció",az interfész megnevezése,címke,"100,0","100,0"
+link_direction,"interfész, link, pod és hálózati funkció",az üzenet iránya a rögzített linken,nyers,"100,0","100,0"
+link_name,"interfész, link, pod és hálózati funkció",a rögzített link neve,nyers,"100,0","100,0"
+cluster_id,"interfész, link, pod és hálózati funkció",a kiszolgáló fürt azonosítója,nyers,"100,0","100,0"
+pod_id,"interfész, link, pod és hálózati funkció",a kiszolgáló SMF-példány (pod) neve,nyers,"100,0","100,0"
+source_id,"interfész, link, pod és hálózati funkció",a küldő hálózati funkció példányazonosítója,nyers,"100,0","100,0"
+destination_id,"interfész, link, pod és hálózati funkció",a fogadó hálózati funkció példányazonosítója,nyers,"100,0","100,0"
+source_nf_type,"interfész, link, pod és hálózati funkció",a küldő hálózati funkció típusa,származtatott,"100,0","100,0"
+destination_nf_type,"interfész, link, pod és hálózati funkció",a fogadó hálózati funkció típusa,származtatott,"100,0","100,0"
+source_ip_address,hálózati cím és alagútinformáció,a küldő fél IP-címe,nyers,"100,0","100,0"
+destination_ip_address,hálózati cím és alagútinformáció,a fogadó fél IP-címe,nyers,"100,0","100,0"
+transport_layer_information_transport_layer_address,hálózati cím és alagútinformáció,"a felhasználói síkú alagút végpontjának címe (a kérésben a rádiós, a válaszban a UPF-oldali végpont)",nyers,"38,9","29,9"
+transport_layer_information_teid,hálózati cím és alagútinformáció,"a felhasználói síkú alagút azonosítója (TEID), az irány szerint mint fent",nyers,"38,9","29,9"
+transport_layer_information_pdu_session_id,hálózati cím és alagútinformáció,az alagútinformáció-blokk munkamenet-mezője; nem a PSI-t hordozza,nyers,"38,9","29,9"
+pdu_session_id,munkamenet- és SBI-tartalom,a PDU-munkamenet azonosítója (PSI),nyers,"8,5","1,3"
+e_rab_id,munkamenet- és SBI-tartalom,"az E-RAB-, illetve EPS-hordozó-azonosító (4G-együttműködés)",nyers,"2,2","19,8"
+dnn,munkamenet- és SBI-tartalom,az adathálózat neve,nyers,"2,5",0
+rattype,munkamenet- és SBI-tartalom,a rádiós hozzáférés típusa,nyers,"1,4",0
+cause,munkamenet- és SBI-tartalom,az SBI-válasz ok-kódja (hiba esetén),nyers,"<0,1","6,0"
+status,munkamenet- és SBI-tartalom,a munkamenet-kontextus állapota (állapotértesítésben),nyers,"<0,1","<0,1"
+guami_mcc,munkamenet- és SBI-tartalom,az AMF globális azonosítójának országkódja,nyers,"1,4",0
+guami_mcc_label,munkamenet- és SBI-tartalom,az országkód megnevezése,címke,"1,4",0
+guami_mnc,munkamenet- és SBI-tartalom,az AMF globális azonosítójának hálózatkódja,nyers,"1,4",0
+guami_mnc_label,munkamenet- és SBI-tartalom,a hálózatkód megnevezése,címke,"1,4",0
+guami_amf_id,munkamenet- és SBI-tartalom,az AMF azonosítója,nyers,"1,4",0
+serving_network_mcc,munkamenet- és SBI-tartalom,a kiszolgáló hálózat országkódja,nyers,"1,4",0
+serving_network_mcc_label,munkamenet- és SBI-tartalom,az országkód megnevezése,címke,"1,4",0
+serving_network_mnc,munkamenet- és SBI-tartalom,a kiszolgáló hálózat hálózatkódja,nyers,"1,4",0
+serving_network_mnc_label,munkamenet- és SBI-tartalom,a hálózatkód megnevezése,címke,"1,4",0
+nas_sm_message_type,NAS-ból kinyert mező,a NAS munkamenet-kezelési üzenet típusa (kód),nyers,"4,8","0,1"
+nas_sm_message_type_label,NAS-ból kinyert mező,a NAS-üzenettípus megnevezése,címke,"4,8","0,1"
+5gsm_cause,NAS-ból kinyert mező,az 5GSM ok-kód,nyers,"2,0","0,1"
+5gsm_cause_label,NAS-ból kinyert mező,az 5GSM ok-kód megnevezése,címke,"2,0","0,1"
+nrcgi_mcc,"helyinformáció (cella, követési terület)",a cellaazonosító országkódja,nyers,"56,7",0
+nrcgi_mcc_label,"helyinformáció (cella, követési terület)",az országkód megnevezése,címke,"56,7",0
+nrcgi_mnc,"helyinformáció (cella, követési terület)",a cellaazonosító hálózatkódja,nyers,"56,7",0
+nrcgi_mnc_label,"helyinformáció (cella, követési terület)",a hálózatkód megnevezése,címke,"56,7",0
+nrcgi_nr_ci,"helyinformáció (cella, követési terület)",az NR-cellaazonosító,nyers,"56,7",0
+nrcgi_nr_ci_label,"helyinformáció (cella, követési terület)",a cellaazonosító kiegészítő címkéje (csak egyes üzenetekben),címke,"1,6",0
+tai_mcc,"helyinformáció (cella, követési terület)",a követési terület országkódja,nyers,"56,7",0
+tai_mcc_label,"helyinformáció (cella, követési terület)",az országkód megnevezése,címke,"56,7",0
+tai_mnc,"helyinformáció (cella, követési terület)",a követési terület hálózatkódja,nyers,"56,7",0
+tai_mnc_label,"helyinformáció (cella, követési terület)",a hálózatkód megnevezése,címke,"56,7",0
+tai_tac,"helyinformáció (cella, követési terület)",a követésiterület-kód (TAC),nyers,"56,7",0
+imsi_hash,előfizetői azonosító (hash),az IMSI sózott hash-e,"nyers, hash-elve","100,0","100,0"
+imeisv_hash,előfizetői azonosító (hash),az IMEISV sózott hash-e,"nyers, hash-elve","80,9","80,9"
+msisdn_hash,előfizetői azonosító (hash),az MSISDN sózott hash-e,"nyers, hash-elve","1,3","1,3"
+msisdn_derived_hash,előfizetői azonosító (hash),a származtatott MSISDN sózott hash-e,"nyers, hash-elve","79,6","79,6"

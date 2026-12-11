@@ -1,0 +1,13 @@
+﻿változat,módszer,tranzakció,riasztási arány %
+régi változat,globális,32192,6.936505964214712
+régi változat,műveletenkénti,32192,3.0162773359840958
+régi változat,fázistudatos,32192,2.8982355864811136
+régi változat,fázistudatos + tartalomtípus,32192,2.1123260437375744
+régi változat,relatív,32192,1.963220675944334
+régi változat,LightGBM (csoportküszöb),32192,1.3761182902584497
+új változat,globális,3805,55.611038107752954
+új változat,műveletenkénti,3805,29.56636005256242
+új változat,fázistudatos,3805,30.512483574244413
+új változat,fázistudatos + tartalomtípus,3805,43.75821287779238
+új változat,relatív,3805,18.134034165571617
+új változat,LightGBM (csoportküszöb),3805,30.670170827858083
